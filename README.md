@@ -1,7 +1,7 @@
 <a href="https://mianharis.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./after-dark.png">
-    <img src="./haris.png" width="100%" alt="Mian Muhammad Haris · Founder of Findversity and backend engineer">
+    <img src="./haris.png" width="100%" alt="Mian Muhammad Haris · Co-founder of Findversity and backend engineer">
   </picture>
 </a>
 
@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/mian-haris-38b873432/">LinkedIn</a>
 </p>
 
-I’m Haris, a backend engineer in Lahore. I founded **[Findversity](https://findversity.com/)** to help students in Pakistan compare universities and make sense of admissions requirements.
+I’m Haris, a backend engineer in Lahore. I co-founded **[Findversity](https://findversity.com/)** to help students in Pakistan compare universities and make sense of admissions requirements.
 
 One question keeps coming up in my work. **What if the request succeeded, but the reply got lost?**
 
