@@ -10,7 +10,7 @@
   &nbsp; · &nbsp;
   <a href="https://findversity.com/">Findversity</a>
   &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/mian-haris-38b873432/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/mian-muhammad-haris-38b873432/">LinkedIn</a>
 </p>
 
 I’m Haris, a backend engineer in Lahore. I co-founded **[Findversity](https://findversity.com/)** to help students in Pakistan compare universities and make sense of admissions requirements.
@@ -64,4 +64,4 @@ One example I like is an hourly rate with no estimate of the hours. The tool sur
 
 ## <img src="./mail.png" width="32" alt=""> Say hello
 
-If you’ve ever had to figure out whether a job ran twice, I’d love to hear how you caught it. [Message me on LinkedIn ↗](https://www.linkedin.com/in/mian-haris-38b873432/)
+If you’ve ever had to figure out whether a job ran twice, I’d love to hear how you caught it. [Message me on LinkedIn ↗](https://www.linkedin.com/in/mian-muhammad-haris-38b873432/)
