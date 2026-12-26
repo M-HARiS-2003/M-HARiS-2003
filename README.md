@@ -42,7 +42,7 @@ I use PostgreSQL advisory locks to coordinate reservations and count pending job
 
 ## <img src="./terminal.png" width="32" alt=""> Delivery Check
 
-I turned that timeout question into a small Python experiment. Change the delivery record in the **[interactive demo](https://mianharis.vercel.app/)** by opening the purple terminal, or [download the Python example and tests](https://mianharis.vercel.app/delivery-check.zip).
+I turned that timeout question into a small Python experiment. [Browse the code and tests on GitHub](https://github.com/M-HARiS-2003/delivery-check), or open the terminal on my [pixel art desktop](https://mianharis.vercel.app/) to try it.
 
 ~~~console
 $ python delivery.py timeout
