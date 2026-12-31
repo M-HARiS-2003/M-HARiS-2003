@@ -22,19 +22,19 @@
     <td width="50%" valign="top">
       <p><img src="./icons/command.svg" width="20" align="absmiddle" alt=""> &nbsp;<strong><a href="https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/command-center.md">Findversity Command Center</a></strong></p>
       <p>Editors check AI drafts of admissions news. The dashboard tracks cost and review time.</p>
-      <samp>Python · FastAPI · <a href="https://mianharis.vercel.app/#agent-evals">Demo ↗</a></samp>
+      <samp>FastAPI · <a href="https://mianharis.vercel.app/#agent-evals">Demo ↗</a></samp>
     </td>
     <td width="50%" valign="top">
       <p><img src="./icons/publish.svg" width="20" align="absmiddle" alt=""> &nbsp;<strong><a href="https://mianharis.vercel.app/Findversity.pdf">Findversity Publishing</a></strong></p>
-      <p>How I keep two workers from publishing the same story twice.</p>
+      <p>When two workers pick up the same story, only one can claim the publishing slot.</p>
       <samp>TypeScript · BullMQ</samp>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><img src="./icons/relay.svg" width="20" align="absmiddle" alt=""> &nbsp;<strong><a href="https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/replyrelay.md">ReplyRelay</a></strong></p>
-      <p>A CRM that drafts replies using the prices we already quoted a client.</p>
-      <samp>PostgreSQL · 12 MCP tools</samp>
+      <p>A CRM that checks past quotes before drafting a reply to a client about pricing.</p>
+      <samp>PostgreSQL · MCP</samp>
     </td>
     <td width="50%" valign="top">
       <p><img src="./icons/search.svg" width="20" align="absmiddle" alt=""> &nbsp;<strong><a href="https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/jitware.md">Jitware</a></strong></p>
@@ -46,7 +46,7 @@
     <td width="50%" valign="top">
       <p><img src="./icons/memory.svg" width="20" align="absmiddle" alt=""> &nbsp;<strong><a href="https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/agent-memory.md">Cross-Platform AI Agent Memory</a></strong></p>
       <p>When I switch from Codex to Antigravity, I can still see why I ruled out a lead.</p>
-      <samp>Python · NetworkX · Obsidian</samp>
+      <samp>Python · NetworkX</samp>
     </td>
     <td width="50%" valign="top">
       <p><img src="./icons/check.svg" width="20" align="absmiddle" alt=""> &nbsp;<strong><a href="https://github.com/M-HARiS-2003/delivery-check">Delivery Check</a></strong></p>
