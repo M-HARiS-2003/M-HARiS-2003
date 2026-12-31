@@ -15,7 +15,19 @@
 
 I’m Haris, a backend engineer in Lahore. I co-founded **[Findversity](https://findversity.com/)** to help students in Pakistan compare universities and make sense of admissions requirements.
 
-One question keeps coming up in my work. **What if the request succeeded, but the reply got lost?**
+## <img src="./terminal.png" width="32" alt=""> Agent Evals
+
+**My dashboard lost nearly six minutes.**
+
+One Findversity carousel took 14 minutes from start to finish. My first timer counted 3m 42s of work and 4m 30s waiting for approval. It missed the stretch between writing and design.
+
+I changed the calculation to subtract both review windows from the full run. That recovered **9m 32s of active time**. The dashboard flags the missing stage detail so I can see exactly where the data runs out.
+
+[![Findversity dashboard showing 53 runs, $7.06 in estimated costs and $1.28 in estimated savings](./agent-evals.png)](https://mianharis.vercel.app/#agent-evals)
+
+[Compare the carousel and news article ↗](https://mianharis.vercel.app/#agent-evals) &nbsp; · &nbsp; [Read the launch post ↗](https://www.linkedin.com/feed/update/urn:li:activity:7544291364184952832/)
+
+I built this with **Python, FastAPI, PostgreSQL and React**. The public demo uses two recorded runs. The editorial service stays private.
 
 ## <img src="./folder.png" width="32" alt=""> Inside Findversity
 
@@ -40,19 +52,7 @@ I use PostgreSQL advisory locks to coordinate reservations and count pending job
 
 [Read the illustrated case study ↗](https://mianharis.vercel.app/Findversity.pdf)
 
-## <img src="./terminal.png" width="32" alt=""> Delivery Check
-
-I turned that timeout question into a small Python experiment. [Browse the code and tests on GitHub](https://github.com/M-HARiS-2003/delivery-check), or open the terminal on my [pixel art desktop](https://mianharis.vercel.app/) to try it.
-
-~~~console
-$ python delivery.py timeout
-check provider records before resending
-
-$ python delivery.py timeout --safe-replay
-retry after backoff
-~~~
-
-The second command assumes the provider guarantees that replaying the request cannot create a duplicate.
+I isolated the retry logic in [Delivery Check](https://github.com/M-HARiS-2003/delivery-check), a small Python example with tests you can run locally.
 
 ## <img src="./book.png" width="32" alt=""> Research memory
 
