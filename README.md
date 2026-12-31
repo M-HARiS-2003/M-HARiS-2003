@@ -23,7 +23,7 @@ The evaluation bar tracks success rates, estimated costs and review time. I coun
 
 [Inside Command Center](https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/command-center.md) · [Compare two runs](https://mianharis.vercel.app/#agent-evals) · [Publishing architecture (PDF)](https://mianharis.vercel.app/Findversity.pdf)
 
-## Selected projects
+## What else I’ve built
 
 **[ReplyRelay](https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/replyrelay.md)** · I built a CRM for two workspaces with PostgreSQL and an MCP server with 12 tools. The assistant can draft a reply using past pricing commitments. A person reviews and sends it.
 
