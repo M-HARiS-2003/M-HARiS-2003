@@ -1,34 +1,57 @@
 <a href="https://mianharis.vercel.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./after-dark.png">
-    <img src="./haris.png" width="100%" alt="Mian Muhammad Haris · Co-founder of Findversity and backend engineer">
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./lahore-mobile-night.png">
+    <source media="(max-width: 640px)" srcset="./lahore-mobile-day.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./lahore-night.png">
+    <img src="./lahore-day.png" width="100%" alt="Mian Muhammad Haris · Co-founder of Findversity and backend engineer">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://mianharis.vercel.app/"><strong>Pixel portfolio</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://findversity.com/">Findversity</a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/mian-muhammad-haris-38b873432/">LinkedIn</a>
+  <samp>
+    <a href="https://mianharis.vercel.app/">portfolio</a> &nbsp;·&nbsp;
+    <a href="https://findversity.com/">findversity</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/mian-muhammad-haris-38b873432/">linkedin</a>
+  </samp>
 </p>
 
-I’m Haris, a backend engineer in Lahore. I co-founded [Findversity](https://findversity.com/) to help students in Pakistan compare universities and keep up with admissions deadlines.
+<p>I’m Haris, a backend engineer in Lahore. I co-founded <strong><a href="https://findversity.com/">Findversity</a></strong> to help students in Pakistan compare universities.</p>
 
-## Findversity Command Center
-
-I built our editorial tools in Python and FastAPI. AI agents turn university notices into drafts. Editors check the sources and approve the visuals. TypeScript workers handle publishing through BullMQ.
-
-The evaluation bar tracks success rates, estimated costs and review time. I count catching a duplicate early as a win. If we’ve already covered a scholarship, why pay to generate another cover?
-
-[Inside Command Center](https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/command-center.md) · [Compare two runs](https://mianharis.vercel.app/#agent-evals) · [Publishing architecture (PDF)](https://mianharis.vercel.app/Findversity.pdf)
-
-## What else I’ve built
-
-**[ReplyRelay](https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/replyrelay.md)** · I built a CRM for two workspaces with PostgreSQL and an MCP server with 12 tools. The assistant can draft a reply using past pricing commitments. A person reviews and sends it.
-
-**[Jitware](https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/jitware.md)** · I built a prospect research workflow for a Belgian automation consultancy. It helps the team find businesses in Flanders and check where manual work might be slowing them down.
-
-**[Cross-Platform AI Agent Memory & Knowledge System](https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/agent-memory.md)** · I connected 50 prospect assessments and 135 project reviews so Codex and Google Antigravity could pick up where the other left off, including why I’d ruled a lead out.
-
-**[Delivery Check](https://github.com/M-HARiS-2003/delivery-check)** · If a publishing request times out, is it safe to send it again? A small Python example with [tests](https://github.com/M-HARiS-2003/delivery-check/blob/main/test_delivery.py).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="./icons/command.svg" width="20" align="absmiddle" alt=""> &nbsp;<strong><a href="https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/command-center.md">Findversity Command Center</a></strong></p>
+      <p>Editors check AI drafts of admissions news. The dashboard tracks cost and review time.</p>
+      <samp>Python · FastAPI · <a href="https://mianharis.vercel.app/#agent-evals">Demo ↗</a></samp>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="./icons/publish.svg" width="20" align="absmiddle" alt=""> &nbsp;<strong><a href="https://mianharis.vercel.app/Findversity.pdf">Findversity Publishing</a></strong></p>
+      <p>How I keep two workers from publishing the same story twice.</p>
+      <samp>TypeScript · BullMQ</samp>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="./icons/relay.svg" width="20" align="absmiddle" alt=""> &nbsp;<strong><a href="https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/replyrelay.md">ReplyRelay</a></strong></p>
+      <p>A CRM that drafts replies using the prices we already quoted a client.</p>
+      <samp>PostgreSQL · 12 MCP tools</samp>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="./icons/search.svg" width="20" align="absmiddle" alt=""> &nbsp;<strong><a href="https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/jitware.md">Jitware</a></strong></p>
+      <p>My research workflow helps Jitware spot tasks that local service firms could automate.</p>
+      <samp>B2B research</samp>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="./icons/memory.svg" width="20" align="absmiddle" alt=""> &nbsp;<strong><a href="https://github.com/M-HARiS-2003/M-HARiS-2003/blob/main/agent-memory.md">Cross-Platform AI Agent Memory</a></strong></p>
+      <p>When I switch from Codex to Antigravity, I can still see why I ruled out a lead.</p>
+      <samp>Python · NetworkX · Obsidian</samp>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="./icons/check.svg" width="20" align="absmiddle" alt=""> &nbsp;<strong><a href="https://github.com/M-HARiS-2003/delivery-check">Delivery Check</a></strong></p>
+      <p>A publishing request times out. Is it safe to retry? I wrote a Python example to test it.</p>
+      <samp>Python · <a href="https://github.com/M-HARiS-2003/delivery-check/blob/main/test_delivery.py">Tests ↗</a></samp>
+    </td>
+  </tr>
+</table>
